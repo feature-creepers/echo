@@ -1,6 +1,0 @@
-export { type AccentName, accents, type EyeComposition, neutralAccent } from './accent.ts'
-export { code, color } from './color.ts'
-export { frame } from './frame.ts'
-export { motion } from './motion.ts'
-export { renderTheme } from './theme.ts'
-export { font, label } from './type.ts'
